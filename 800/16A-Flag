@@ -1,0 +1,31 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n , m;
+    cin >> n >> m;
+
+    string last= " ";
+    int flag =1;
+
+    while (n--){
+        string row;
+        cin >> row;
+
+        if(row != string(m,row[0])){
+            flag =0;
+        }
+        
+        if (row == last){
+            flag =0;
+        }
+        last =row;
+    }
+    if (flag == 1){
+        cout << "YES";
+    }else{
+        cout << "NO";
+    }
+    return 0;
+
+}
